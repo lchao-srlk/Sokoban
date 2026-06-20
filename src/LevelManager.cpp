@@ -9,7 +9,7 @@
 
 bool LevelManager::loadLevel(int levelIndex, Map& map, Player& player)
 {
-    std::fstream file("levels.txt");
+    std::fstream file("../levels.txt");
     if (!file.is_open()) return false;
 
     std::string line;
